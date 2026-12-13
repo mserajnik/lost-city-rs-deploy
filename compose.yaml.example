@@ -20,7 +20,7 @@ services:
     # The `&app-environment` anchor is used by the `check-deploy-version`
     # service and has to stay.
     environment: &app-environment
-      - LOST_CITY_RS_DEPLOY_VERSION=1 # See `docs/breaking-changes.md`.
+      - LOST_CITY_RS_DEPLOY_VERSION=2 # See `docs/breaking-changes.md`.
       - TZ=Etc/UTC # The time zone, usually your host's.
       - LOST_CITY_RS_UID=1000 # On Linux, the owner of the bind mounts. To change this after the first start, change their owner on the host as well.
       - LOST_CITY_RS_GID=1000 # On Linux, the group of the bind mounts. To change this after the first start, change their group on the host as well.

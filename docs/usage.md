@@ -89,11 +89,9 @@ effect once you set a newer tag.
 
 > [!WARNING]
 > Switching to another game version by changing the image tag is unsupported.
-> The versions apply different database migrations, so the switch can leave
-> your data unusable. To start a new installation with another version, back up
-> `storage/` first, and then follow the
-> [quick start section](../README.md#quick-start) in a new clone of this
-> repository.
+> To start a new installation with another version, back up `storage/` first,
+> and then follow the [quick start section](../README.md#quick-start) in a new
+> clone of this repository.
 
 ### Updating your clone
 

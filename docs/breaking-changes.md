@@ -16,6 +16,35 @@ Then apply every entry up to that version, and set
 `LOST_CITY_RS_DEPLOY_VERSION` to that number in the `app` service in your
 `compose.yaml`.
 
+## Version 2 (2026-12-13)
+
+Version 2 needs a change only if you run the game version `244` or `245.2`. For
+the other versions, you only have to set `LOST_CITY_RS_DEPLOY_VERSION` to `2`
+and can skip the rest of the instructions below.
+
+Lost City RS replaced the database migrations of the versions `244` and `245.2`
+with a new database schema. Neither Lost City RS nor lost-city-rs-deploy
+provides an automatic migration for existing databases, so the container stops
+with an error from Prisma, the migration tool Lost City RS uses.
+
+If you accept losing the existing accounts, while still keeping the characters,
+the easiest way is to start with a new, empty database:
+
+1. Stop the container by running `docker compose down`.
+2. Move the `db.sqlite*` files in `storage/database/` out of your clone. It is
+   recommended to keep them as a backup.
+3. Set `LOST_CITY_RS_DEPLOY_VERSION` to `2`, pull the new image by running
+   `docker compose pull`, and start the container by running
+   `docker compose up -d`. The `app` service then creates a new database.
+
+The new database contains none of your existing accounts, but the characters in
+`storage/data/players/` stay. On the first login with a previously used
+username, an account is created automatically with the password entered there,
+and the existing character is assigned to it.
+
+If you want to keep passwords or other account data, you have to work out
+yourself how to port them over.
+
 ## Version 1 (2026-10-04)
 
 The relaunch replaced the history of this repository, so `git pull` fails in a

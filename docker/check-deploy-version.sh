@@ -9,7 +9,7 @@
 
 # Raise this with each breaking change that needs the user to act, and add the
 # change to `docs/breaking-changes.md`.
-expected_deploy_version=1
+expected_deploy_version=2
 
 deploy_version="${LOST_CITY_RS_DEPLOY_VERSION:-}"
 if [ "$deploy_version" != "$expected_deploy_version" ]; then

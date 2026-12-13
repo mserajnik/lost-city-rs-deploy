@@ -3,15 +3,6 @@
 [![Lint status][badge-lint-status]][badge-lint-status-url]
 [![Build status][badge-build-status]][badge-build-status-url]
 
----
-
-> [!WARNING]
-> lost-city-rs-deploy was relaunched on 2026-10-04 with major changes that
-> require adjusting your configuration. If you used it before this date, work
-> through the [breaking changes](docs/breaking-changes.md) before you update.
-
----
-
 lost-city-rs-deploy is a Docker-based solution for running
 [Lost City RS][lost-city-rs]. It offers:
 
