@@ -4,7 +4,7 @@ services:
   app:
     # The `&app-image` anchor is used by the `check-deploy-version` service and
     # has to stay.
-    image: &app-image ghcr.io/mserajnik/lost-city-rs:274
+    image: &app-image ghcr.io/mserajnik/lost-city-rs:289
     restart: unless-stopped
     healthcheck:
       test: ['CMD', 'nc', '-z', 'localhost', '8888'] # The port has to match `WEB_PORT`.
@@ -25,6 +25,7 @@ services:
       - LOST_CITY_RS_UID=1000 # On Linux, the owner of the bind mounts. To change this after the first start, change their owner on the host as well.
       - LOST_CITY_RS_GID=1000 # On Linux, the group of the bind mounts. To change this after the first start, change their group on the host as well.
       - WEB_PORT=8888 # The port of the web client inside the container.
+      - WEB_TRUST_PROXY= # The reverse proxies trusted to pass on the client addresses. Empty trusts none.
       - NODE_MEMBERS=true # Turns the members features on.
       - NODE_XPRATE=1 # The experience rate multiplier.
 

@@ -25,6 +25,7 @@ fully playable, each from that version's branches of
 
 | Version | Image                                  |
 | ------- | -------------------------------------- |
+| `289`   | `ghcr.io/mserajnik/lost-city-rs:289`   |
 | `274`   | `ghcr.io/mserajnik/lost-city-rs:274`   |
 | `254`   | `ghcr.io/mserajnik/lost-city-rs:254`   |
 | `245.2` | `ghcr.io/mserajnik/lost-city-rs:245.2` |
@@ -36,7 +37,7 @@ More images are added as more versions become fully playable.
 ### Pinning a specific Lost City RS build
 
 Each image also has a tag with the two commits it contains, as 7-character
-prefixes, such as `274-engine.1d25566-content.65b754f`. Use such a tag to pin
+prefixes, such as `289-engine.407eacb-content.67c23e1`. Use such a tag to pin
 your installation to a specific build.
 
 Since the Docker images are generally built only once a day, there is likely no

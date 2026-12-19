@@ -9,7 +9,7 @@ lost-city-rs-deploy is a Docker-based solution for running
 - __Prebuilt Docker images for both `amd64` and `arm64`, built with GitHub
   Actions__: simply pull the image for your architecture and get started.
 - __The ability to run any supported version of Lost City RS__: prebuilt images
-  for all fully playable versions, from `225` to `274`, are provided.
+  for all fully playable versions, from `225` to `289`, are provided.
 - __Automated database migrations__: when you pull the latest Docker image and
   re-create the container, the migrations are applied automatically to keep
   your database up to date at all times.

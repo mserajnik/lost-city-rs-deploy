@@ -12,15 +12,17 @@ sources:
     repository: LostCityRS/Engine-TS
     branch: "{variant}"
     pins:
-      "274": 6c71555d1ef5057721158de775b450e1df7096c6
-      "254": c548801dfbccc53e47e63e4d09ca4c6dfaba4ef7
-      "245.2": 98631c6f783a5a1df232c7cd9d1fdafbe11c20c4
-      "244": 0582edb63b0697c03588b6f79c997a719d648143
-      "225": 521351a560742ec7bb8724c8ff717f209b1bdc3a
+      "289": 9893b9c25a524c2421bd3a77e7f12e09274dfee9
+      "274": 31d4aeb560a7fa576be6d8d72f6e34bf281aad41
+      "254": 1aa80148b782e472c99a6079987436d555ec0da5
+      "245.2": 27185e075567167ab02e008477d43e16d624ec4e
+      "244": d1015a6df622df767b2822fc60017b119e0e12db
+      "225": f16f068aa8ed4c937f64a83697414b6c60a7d9b5
   content:
     repository: LostCityRS/Content
     branch: "{variant}"
     pins:
+      "289": d0122985fdcc37b6ae0d572e042ad95a5e2f678d
       "274": d0122985fdcc37b6ae0d572e042ad95a5e2f678d
       "254": d0122985fdcc37b6ae0d572e042ad95a5e2f678d
       "245.2": d0122985fdcc37b6ae0d572e042ad95a5e2f678d
@@ -29,8 +31,9 @@ sources:
 
 # One variant per game version, each a branch of both repositories.
 variants:
-  "274":
+  "289":
     moving-tags: [latest]
+  "274": {}
   "254": {}
   "245.2": {}
   "244": {}

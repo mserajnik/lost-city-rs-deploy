@@ -75,7 +75,7 @@ body:
     attributes:
       label: Image versions
       description: |
-        The output of the following commands (replace `<version>` with the game version you use, such as `274`):
+        The output of the following commands (replace `<version>` with the game version you use, such as `289`):
 
         ```sh
         docker compose images
