@@ -12,12 +12,12 @@ sources:
     repository: LostCityRS/Engine-TS
     branch: "{variant}"
     pins:
-      "289": 9893b9c25a524c2421bd3a77e7f12e09274dfee9
-      "274": 31d4aeb560a7fa576be6d8d72f6e34bf281aad41
-      "254": 1aa80148b782e472c99a6079987436d555ec0da5
-      "245.2": 27185e075567167ab02e008477d43e16d624ec4e
-      "244": d1015a6df622df767b2822fc60017b119e0e12db
-      "225": f16f068aa8ed4c937f64a83697414b6c60a7d9b5
+      "289": d27dc32057ef024149732132639e6db28ee86f2c
+      "274": 9da8335f79eab37fc14ae3c951f11d0e36a0b087
+      "254": 690e57eea53657448a92994cb8c250514b052483
+      "245.2": 6c9d0f078f8e2c04294a65e8f6370c76c7dcbe1b
+      "244": aa14f6a20d33596955c123db80b72e179523020c
+      "225": 8064d2887ba4313ef09f88a11b7302b460c5b1e1
   content:
     repository: LostCityRS/Content
     branch: "{variant}"
